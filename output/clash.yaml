@@ -7,53 +7,8 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-10T04:25:19.469629+00:00'
+generated-at: '2026-12-10T20:00:06.450832+00:00'
 proxies:
-- name: 🇸🇬 新加坡 | SGP 5
-  server: 52.77.228.114
-  port: 443
-  type: hysteria2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本 | JPN 2
-  server: sclass-c2.catcat321.com
-  port: 20003
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇯🇵 日本 | JPN 3
-  server: 107.148.2.28
-  port: 443
-  type: vless
-  uuid: 123f5a88-35bc-49a6-831a-cf0f31fcb76f
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇭🇰 香港 | HKG
-  server: 191.223.39.194
-  port: 443
-  type: vless
-  uuid: 9b8257a5-78d3-47af-9aeb-e7c187fead82
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - type: ss
   name: 🇯🇵JP日本丨yoyapai.com (4)
   server: 47.91.15.175
@@ -63,224 +18,99 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇯🇵 日本 | JPN
-  server: 172.81.96.29
-  port: 443
-  type: vless
-  uuid: f36d8190-4882-4bac-985e-846153e03b0e
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 4
-  server: 156.245.144.61
-  port: 46977
-  type: vless
-  uuid: 00c97b16-a2a2-4ed8-be63-67ca6a6163d4
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-  servername: www.amazon.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇺🇸 美国 | USA 5
-  server: 129.146.117.3
-  port: 50356
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: FdakiR5H54XrsrIIsbv3hbBrjW2H19OBOU5Ge+3NBWE=
-  udp: true
-- name: 🇺🇸 美国 | USA 9
-  server: 196.240.125.237
-  port: 8443
-  type: vless
-  uuid: a7db48c8-f072-4dac-ac17-32eb6f04d11d
-  tls: true
-  alpn:
-  - h2
-  flow: xtls-rprx-vision
-  servername: api-v1-6b18bb80.sirius.com.de
-  client-fingerprint: ios
-  network: tcp
-  udp: true
-- name: 🇺🇸 美国 | USA 8
-  server: f7.w-2.de5.net
-  port: 443
-  type: vless
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  tls: true
-  alpn:
-  - http/1.1
-  servername: f7.w-2.de5.net
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
-    host: f7.w-2.de5.net
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 16
-  server: 196.240.125.26
-  port: 8443
-  type: vless
-  uuid: 3b6238aa-cd74-4798-8166-c57795a80c12
-  tls: true
-  alpn:
-  - h2
-  flow: xtls-rprx-vision
-  servername: api-v1-6b186820.sirius.com.de
-  client-fingerprint: safari
-  network: tcp
-  udp: true
-- name: 🇺🇸 美国 | USA 7
-  server: 137.175.6.23
-  port: 443
-  type: vless
-  uuid: ad5883aa-bee7-46a7-8651-766641d8f0d0
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
-    short-id: 757dc37bbfc27a79
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇺🇸 美国 | USA
-  server: 104.17.136.102
-  port: 2087
-  type: vless
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rezanoori4295.pages.dev
-  udp: true
-- name: 🇺🇸 美国 | USA 12
-  server: 172.245.106.236
-  port: 52080
-  type: vmess
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  alterId: 0
-  cipher: auto
-  tls: false
+- name: 🇺🇸 美国 | USA 11
+  server: 38.6.222.132
+  port: 11008
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  sni: bing.com
   skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
+  alpn:
+  - h3
   udp: true
-- name: 🇩🇪 德国 | DEU 2
-  server: saas.sin.fan
+- name: 🇺🇸 美国 | USA 20
+  server: a67a39g.us12.safetunn.shop
   port: 443
   type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   tls: true
-  servername: v1n6.11676767.xyz
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /documents/document/ad
-    headers:
-      Host: v1n6.11676767.xyz
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 27275890f08a
   udp: true
-- name: 🇮🇳 印度 | IND
-  server: 93.152.217.175
+- name: 🇺🇸 美国 | USA 24
+  server: 8cc3e3t.us12.safetunn.shop
   port: 443
   type: vless
-  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   tls: true
-  servername: insightfailover.ratethatrestaurant.org
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+  servername: 8cc3e3t.us12.safetunn.shop
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /media/ws/
-  udp: true
-- name: 🇩🇪 德国 | DEU 7
-  server: 15.224.222.136
+  network: tcp
+- name: 🇺🇸 美国 | USA 28
+  server: 198.44.20.198
   port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  type: vless
+  uuid: 544153f7-5ec9-4a09-8653-8626228e4bba
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: yWk-xDcaFp4CS5ObmGBzMKFyl_O290-EIC7Xd_XywiA
+  servername: dl.google.com
+  client-fingerprint: chrome
+  network: tcp
   udp: true
-- name: 🇮🇹 意大利 | ITA 2
+- type: ss
+  name: ❓未知丨yoyapai.com (5)
   server: 202.50.253.18
   port: 19999
-  type: ss
-  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
   udp: true
-- name: 🇮🇹 意大利 | ITA 4
-  server: 202.50.253.27
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇩🇪DE德国丨yoyapai.com
+  server: 202.50.253.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 | ITA 2
+  server: 202.50.253.45
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- type: vless
-  name: 🇨🇦CA加拿大丨yoyapai.com (6)
-  server: 104.21.70.21
-  port: 8080
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  udp: true
-  tls: false
-  servername: xstack.mahanfixe.workers.dev
-  sni: xstack.mahanfixe.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /xiron
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-- name: 🇳🇱 荷兰 | NLD
-  server: 196.240.125.26
-  port: 8443
-  type: vless
-  uuid: 842932c4-0abc-49b0-8110-9a0f5340f6dd
-  tls: true
-  flow: xtls-rprx-vision
-  servername: api-v1-6b186784.sirius.com.de
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 4
-  server: 201.34.142.108
-  port: 443
-  type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  tls: true
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /assets/nlrelay01/
-    mode: auto
-  udp: true
 - name: 🇸🇪 瑞典 | SWE 2
-  server: 212.2.36.103
+  server: 136.148.219.215
   port: 443
   type: vless
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
   tls: true
+  packet-encoding: xudp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
-    short-id: 227f99523234d6c5
-  servername: aa4de5t.se-p1.hopnode.icu
-  client-fingerprint: chrome
+    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
+  servername: samtalsrum.mooo.com
+  client-fingerprint: firefox
   network: tcp
   udp: true
 - type: ss
@@ -292,14 +122,15 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 | RUS
-  server: 103.88.243.142
-  port: 11592
-  type: hysteria2
-  password: 41edb44c8e
-  auth: 41edb44c8e
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
+- type: ss
+  name: 🇮🇹IT意大利丨yoyapai.com (4)
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - type: ss
   name: 🇮🇹IT意大利丨yoyapai.com
   server: 202.50.253.54
@@ -310,58 +141,30 @@ proxies:
   tls: false
   skip-cert-verify: false
 - name: 🇩🇪 德国 | DEU 3
-  server: 13.36.234.143
+  server: 185.223.57.105
   port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  type: vless
+  uuid: 6b6348fa-990e-4911-ae5d-69e8341ab831
+  tls: true
+  reality-opts:
+    public-key: gNzfcjuvYxhC5lvUYrr_c4g4PvM0P8fHPU2onruZWTo
+    short-id: 7876171ef1d2a639
+  servername: b7fc52g.fi16.safetunn.shop
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: a27238d690f1
   udp: true
 - type: ss
-  name: 🇮🇹IT意大利丨yoyapai.com (4)
-  server: 202.50.253.99
+  name: ❓未知丨yoyapai.com (4)
+  server: 202.50.253.27
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇹🇷 土耳其 | TUR
-  server: homestead-walloping.sports-streams.org
-  port: 443
-  type: vless
-  uuid: cf8afa1e-3e4f-48b8-a4cb-0c4e7bcb3d64
-  tls: true
-  reality-opts:
-    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
-  servername: worldoftanks.eu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: worldoftanks.eu
-    mode: auto
-  udp: true
-- name: 🇩🇪 德国 | DEU 5
-  server: 34.245.102.218
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 🇩🇪 德国 | DEU 6
-  server: dr.lezzatflow.ir
-  port: 2083
-  type: vless
-  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY
-    short-id: e17a4b39c5853660
-  servername: tgju.org
-  client-fingerprint: qq
-  network: tcp
-  udp: true
 - type: vless
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 196.196.148.85
@@ -376,66 +179,17 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-- name: 🇵🇱 波兰 | POL
-  server: 45.92.143.22
-  port: 443
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: 1463e3da6fb051f8
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇮🇹 意大利 | ITA
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 波兰 | POL 2
-  server: 170.168.5.35
-  port: 443
-  type: vless
-  uuid: 1f43201f-a694-0017-bf02-7403987c198b
-  tls: true
-  servername: ru1g.offzaim.online
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /cd
-    headers:
-      Host: ru1g.offzaim.online
-  udp: true
 - name: 🇸🇪 瑞典 | SWE
-  server: 212.2.36.103
+  server: 196.196.148.227
   port: 443
   type: vless
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-  servername: e9cc2et.se-p1.hopnode.icu
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国 | DEU 4
-  server: 2.31.216.133
-  port: 2083
-  type: vless
-  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY
-    short-id: e17a4b39c5853660
-  servername: tgju.org
-  client-fingerprint: qq
   network: tcp
   udp: true
 - type: ss
@@ -448,225 +202,77 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: ❓未知丨yoyapai.com (56)
-  server: 47.254.128.109
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇩🇪 德国 | DEU 9
-  server: 2.31.216.133
-  port: 8080
-  type: vless
-  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
-  tls: true
-  flow: xtls-rprx-vision
-  servername: direct.tkteam-shop.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国 | DEU
-  server: 177.1.187.187
-  port: 443
-  type: vless
-  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE
-    short-id: 29455a3a790acbd0
-  servername: mcde.67resserv67.info
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇱🇻 拉脱维亚 | LVA
-  server: 196.240.5.25
-  port: 443
-  type: vless
-  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
-  tls: true
-  alpn:
-  - h2
-  servername: 96c7d0b7.ferrin.uk
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /lv
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 3
-  server: 196.240.4.22
-  port: 443
-  type: vless
-  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
-  tls: true
-  alpn:
-  - h2
-  servername: 4c922a45.ferrin.uk
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /
-    mode: auto
-  udp: true
-- type: ss
-  name: 🇮🇹IT意大利丨yoyapai.com (7)
-  server: 202.50.253.36
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: ❓未知丨yoyapai.com (2)
-  server: 202.50.253.45
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 | TUR 2
-  server: 153.56.229.45
-  port: 443
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
-  servername: db66aft.ch1.h1clayd.click
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇮🇹 意大利 | ITA 3
+  name: ❓未知丨yoyapai.com
   server: 202.50.253.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 | ITA 3
+  server: 202.50.253.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 荷兰 | NLD 5
-  server: 196.240.125.237
-  port: 8443
-  type: vless
-  uuid: 6b79c862-21da-4a27-aba4-40a08d4a5464
-  tls: true
-  flow: xtls-rprx-vision
-  servername: api-v1-6b18bb8f.sirius.com.de
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国 | DEU 10
-  server: 31.76.30.253
-  port: 8010
-  type: vless
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  tls: true
-  servername: fi2.detectivegame.world
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /xh
-    host: fi2.detectivegame.world
-    mode: auto
-  udp: true
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - 🇸🇬 新加坡 | SGP 5
-  - 🇯🇵 日本 | JPN 2
-  - 🇯🇵 日本 | JPN 3
-  - 🇭🇰 香港 | HKG
   - 🇯🇵JP日本丨yoyapai.com (4)
-  - 🇯🇵 日本 | JPN
-  - 🇸🇬 新加坡 | SGP 4
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 9
-  - 🇺🇸 美国 | USA 8
-  - 🇺🇸 美国 | USA 16
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 12
-  - 🇩🇪 德国 | DEU 2
-  - 🇮🇳 印度 | IND
-  - 🇩🇪 德国 | DEU 7
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA 20
+  - 🇺🇸 美国 | USA 24
+  - 🇺🇸 美国 | USA 28
+  - ❓未知丨yoyapai.com (5)
+  - 🇩🇪DE德国丨yoyapai.com
   - 🇮🇹 意大利 | ITA 2
-  - 🇮🇹 意大利 | ITA 4
-  - 🇨🇦CA加拿大丨yoyapai.com (6)
-  - 🇳🇱 荷兰 | NLD
-  - 🇳🇱 荷兰 | NLD 4
   - 🇸🇪 瑞典 | SWE 2
   - 🇳🇿NZ新西兰丨yoyapai.com
-  - 🇷🇺 俄罗斯 | RUS
+  - 🇮🇹IT意大利丨yoyapai.com (4)
   - 🇮🇹IT意大利丨yoyapai.com
   - 🇩🇪 德国 | DEU 3
-  - 🇮🇹IT意大利丨yoyapai.com (4)
-  - 🇹🇷 土耳其 | TUR
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 6
+  - ❓未知丨yoyapai.com (4)
   - 🇪🇸ES西班牙丨yoyapai.com
-  - 🇵🇱 波兰 | POL
-  - 🇮🇹 意大利 | ITA
-  - 🇵🇱 波兰 | POL 2
   - 🇸🇪 瑞典 | SWE
-  - 🇩🇪 德国 | DEU 4
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (56)
-  - 🇩🇪 德国 | DEU 9
-  - 🇩🇪 德国 | DEU
-  - 🇱🇻 拉脱维亚 | LVA
-  - 🇳🇱 荷兰 | NLD 3
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - ❓未知丨yoyapai.com (2)
-  - 🇹🇷 土耳其 | TUR 2
+  - ❓未知丨yoyapai.com
   - 🇮🇹 意大利 | ITA 3
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇩🇪 德国 | DEU 10
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: HK-POOL
   type: url-test
   proxies:
-  - 🇭🇰 香港 | HKG
+  - 🇯🇵JP日本丨yoyapai.com (4)
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA 20
+  - 🇺🇸 美国 | USA 24
+  - 🇺🇸 美国 | USA 28
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: JP-POOL
   type: url-test
   proxies:
-  - 🇯🇵 日本 | JPN 2
-  - 🇯🇵 日本 | JPN 3
   - 🇯🇵JP日本丨yoyapai.com (4)
-  - 🇯🇵 日本 | JPN
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: US-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 9
-  - 🇺🇸 美国 | USA 8
-  - 🇺🇸 美国 | USA 16
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 12
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA 20
+  - 🇺🇸 美国 | USA 24
+  - 🇺🇸 美国 | USA 28
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA
-  - 🇯🇵JP日本丨yoyapai.com (4)
-  - 🇺🇸 美国 | USA 12
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 3
-  - 🇮🇹 意大利 | ITA 4
+  - 🇺🇸 美国 | USA 24
+  - 🇺🇸 美国 | USA 20
+  - 🇮🇹IT意大利丨yoyapai.com (4)
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
