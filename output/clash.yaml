@@ -7,36 +7,62 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-12T19:16:17.980893+00:00'
+generated-at: '2026-12-13T08:04:45.073239+00:00'
 proxies:
-- name: 🇭🇰 香港 | HKG 2
-  server: f01.fzvip1.com
-  port: 27110
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇭🇰 香港 | HKG 3
-  server: f01.fzvip1.com
-  port: 27100
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇭🇰 香港 | HKG
-  server: 8.217.1.203
-  port: 8443
+- name: 🇭🇰 香港 | HKG 4
+  server: vl.029.node-for-bigairport.com
+  port: 443
   type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
   tls: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
+    public-key: _XY1RYJy7ldESRspFIlpYz-Y5cE0aaqURVzst77Bw10
+    short-id: 33b081c5437fe4
+  servername: ap-east-1.console.aws.amazon.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇭🇰 香港 | HKG 3
+  server: 8.210.92.38
+  port: 443
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
   client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇯🇵 日本 | JPN 3
+  server: vl.026.node-for-bigairport.com
+  port: 443
+  type: vless
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: EBUEGanSWZvGrqoeqOaX4M-2K1mf-UU6iPizhSfYnBc
+    short-id: 518e5beb
+  servername: ap-northeast-1.console.aws.amazon.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇭🇰 香港 | HKG 5
+  server: vl.004.node-for-bigairport.com
+  port: 443
+  type: vless
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: rAxzB1FhfxBO9ijh5FLVmo21nVVrkGxnH9ZUaORZgQA
+    short-id: e34bd35bf4
+  servername: ap-east-1.console.aws.amazon.com
+  client-fingerprint: firefox
   network: tcp
   udp: true
 - type: ss
@@ -48,39 +74,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇯🇵 日本 | JPN
-  server: f01.fzvip1.com
-  port: 27160
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇺🇸 美国 | USA 8
-  server: f01.fzvip1.com
-  port: 27240
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇺🇸 美国 | USA 7
-  server: hozix.ge.takrah.xyz
-  port: 22
-  type: vless
-  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /
-    headers:
-      Host:
-      - hubspot.com
-  udp: true
-- name: 🇺🇸 美国 | USA 4
+- name: 🇺🇸 美国 | USA 9
   server: 198.247.70.193
   port: 33556
   type: tuic
@@ -95,292 +89,156 @@ proxies:
   request-timeout: 0
   udp-relay-mode: native
   congestion-controller: bbr
-- name: 🇺🇸 美国 | USA 3
-  server: 38.6.222.132
-  port: 11008
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇺🇸 美国 | USA
-  server: 16.216.65.131
-  port: 8443
-  type: hysteria2
-  password: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
-  auth: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
-  fingerprint: 965966efec95506f1cb862b0293b187deeb1d8db78ee40b381b9543a78ff98d6
-  sni: video131.dxpros.space
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 2
-  server: 137.175.82.41
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇩🇪 德国 | DEU 2
-  server: 188.225.39.176
+- name: 🇺🇸 美国 | USA 20
+  server: vl.030.node-for-bigairport.com
   port: 443
-  type: hysteria2
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  auth: 0xJ5rAQVkpnQxcwec26DWh
-  sni: www.godotengine.org
-  skip-cert-verify: true
-  udp: true
-- name: 🇳🇬 尼日利亚 | NGA
-  server: 169.40.37.218
-  port: 25330
   type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
   tls: true
-  packet-encoding: xudp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
-    short-id: d5ecb7f638c7d229
-  servername: 35752dr.es1.hopnode.icu
+    public-key: VmW98Kp-1hor3whgMc3txhLEXq12pSBe_Zz-Put3llo
+    short-id: d466a9
+  servername: us-west-2.console.aws.amazon.com
   client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇮🇹 意大利 | ITA 10
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 8
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 2
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 4
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 4
-  server: 5d0319t.nl7.h1clayd.click
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇰🇷 韩国 | KOR 3
-  server: f01.fzvip1.com
-  port: 27190
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN
-  server: f01.fzvip1.com
-  port: 27150
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇮🇹 意大利 | ITA 6
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇷🇺 俄罗斯 | RUS
-  server: 103.88.243.142
-  port: 11592
-  type: hysteria2
-  password: 41edb44c8e
-  auth: 41edb44c8e
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
-- name: 🇩🇪 德国 | DEU 3
-  server: 89.150.40.253
-  port: 443
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  servername: c2a3fcg.de27.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 7b9452553f64
-  udp: true
-- name: 🇨🇦 加拿大 | CAN
-  server: f01.fzvip1.com
-  port: 27300
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇪🇪 爱沙尼亚 | EST
-  server: 79.182.72.1
-  port: 443
-  type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-  tls: true
-  packet-encoding: xudp
-  reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-  servername: 4d4f0et.ee5.safetunn.shop
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- type: vless
-  name: 🇪🇸ES西班牙丨yoyapai.com
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- name: 🇩🇪 德国 | DEU 6
-  server: www.yearn.studio
-  port: 443
-  type: vless
-  uuid: 54c268b2-10e4-4e5f-931d-71f3fae3ac26
-  tls: true
-  encryption: mlkem768x25519plus.native.0rtt.i3nEdZDcjYKq3qFFKcdWpamvo17YRV_kqDodhC6j6lw
-  servername: www.yearn.studio
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /up
-    headers:
-      Host: d3h.ircloud.space
-    v2ray-http-upgrade: true
-  udp: true
-- name: 🇮🇹 意大利 | ITA
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇭 菲律宾 | PHL
-  server: f01.fzvip1.com
-  port: 27305
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇮🇹 意大利 | ITA 5
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 9
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 | DEU 4
-  server: aisplay.ais.co.th
-  port: 80
-  type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+- name: 🇺🇸 美国 | USA 25
+  server: 172.245.106.236
+  port: 52080
+  type: vmess
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
   tls: false
-  network: ws
-  ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
-  udp: true
-- name: 🇲🇾 马来西亚 | MYS
-  server: f01.fzvip1.com
-  port: 27312
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
+  alpn:
+  - ''
   skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
   udp: true
-- name: 🇳🇱 荷兰 | NLD 6
-  server: ru-nltw1.wemakecode.ru
+- name: 🇺🇸 美国 | USA 6
+  server: u4.000000805.kdns.fr
   port: 443
   type: vless
-  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
   tls: true
-  servername: ru-nltw1.wemakecode.ru
-  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  servername: u4.000000805.kdns.fr
+  client-fingerprint: android
   network: xhttp
   xhttp-opts:
-    path: /api/v2/nl-xhttp/
-    host: ru-nltw1.wemakecode.ru
+    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
+    host: u4.000000805.kdns.fr
     mode: auto
   udp: true
-- name: 🇮🇩 印尼 | IDN
-  server: f01.fzvip1.com
-  port: 27315
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 2
-  server: 196.242.10.27
+- name: 🇺🇸 美国 | USA 7
+  server: u3.000000801.kdns.fr
   port: 443
   type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
   tls: true
+  alpn:
+  - http/1.1
+  servername: u3.000000801.kdns.fr
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /W57AJg5JgeeXFs547gb2fitct
+    host: u3.000000801.kdns.fr
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA
+  server: u9.000000805.kdns.fr
+  port: 443
+  type: vless
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  tls: true
+  alpn:
+  - http/1.1
+  servername: u9.000000805.kdns.fr
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
+    host: u9.000000805.kdns.fr
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 10
+  server: 8cc3e3t.us12.safetunn.shop
+  port: 443
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+  servername: 8cc3e3t.us12.safetunn.shop
+  client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇳🇬 尼日利亚 | NGA 2
+- name: 🇺🇸 美国 | USA 19
+  server: n3.x99999999x-s.kdns.fr
+  port: 443
+  type: vless
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  tls: true
+  alpn:
+  - http/1.1
+  servername: n3.x99999999x-s.kdns.fr
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
+    host: n3.x99999999x-s.kdns.fr
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 17
+  server: vl.005.node-for-bigairport.com
+  port: 443
+  type: vless
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: -mfTYsZrNua6VlZPaMEV71rejbPyQ_7OmUqfF2pZWmw
+    short-id: d0de44
+  servername: us-west-2.console.aws.amazon.com
+  client-fingerprint: safari
+  network: tcp
+  udp: true
+- name: 🇺🇸 美国 | USA 2
+  server: b0.iran.pvf.cc
+  port: 443
+  type: vless
+  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: b0.iran.pvf.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /W57AJg5JgeeXFs547gb2fitct
+    host: b0.iran.pvf.cc
+    mode: auto
+  udp: true
+- name: 🇩🇪 德国 | DEU 2
+  server: uk.fusetea.ir
+  port: 154
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X
+  udp: true
+- name: 🇳🇬 尼日利亚 | NGA
   server: 35752dr.es1.hopnode.icu
   port: 25330
   type: vless
@@ -394,36 +252,180 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇩🇪 德国 | DEU
-  server: 188.225.38.181
-  port: 443
-  type: hysteria2
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  auth: 0xJ5rAQVkpnQxcwec26DWh
-  sni: www.godotengine.org
-  skip-cert-verify: true
+- name: 🇮🇹 意大利 | ITA 2
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 荷兰 | NLD 3
-  server: 201.34.142.108
+- name: 🇮🇹 意大利 | ITA 4
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇩 摩尔多瓦 | MDA
+  server: 80.66.79.158
   port: 443
   type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
   tls: true
+  packet-encoding: xudp
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇳🇱 荷兰 | NLD
+  server: 147.45.157.234
+  port: 443
+  type: vless
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  tls: true
+  servername: ru-nltw1.wemakecode.ru
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /assets/nlrelay01/
+    path: /api/v2/nl-xhttp/
     mode: auto
   udp: true
-- name: 🇮🇹 意大利 | ITA 3
+- name: 🇰🇷 韩国 | KOR 3
+  server: vl.027.node-for-bigairport.com
+  port: 443
+  type: vless
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg
+    short-id: 7a633511
+  servername: ap-northeast-2.console.aws.amazon.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- type: ss
+  name: 🇳🇿NZ新西兰丨yoyapai.com
+  server: 202.50.253.81
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 | ITA 6
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | ITA
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | ITA 5
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 | DEU 4
+  server: uk.fusetea.ir
+  port: 154
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+  udp: true
+- name: 🇫🇷 法国 | FRA
+  server: mwfghjklsd.proxyaether.online
+  port: 8443
+  type: vless
+  uuid: 9a97725d-12f6-4b67-9153-37d7130799f7
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs
+  servername: partners.gosuslugi.ru
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇱🇻 拉脱维亚 | LVA 2
+  server: 196.240.6.122
+  port: 443
+  type: vless
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  tls: true
+  servername: 96c7d0b7.ferrin.uk
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /lv
+    mode: auto
+  udp: true
+- name: 🇱🇻 拉脱维亚 | LVA
+  server: 196.240.5.25
+  port: 443
+  type: vless
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  tls: true
+  alpn:
+  - h2
+  servername: 96c7d0b7.ferrin.uk
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /lv
+    mode: auto
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 3
+  server: 196.240.5.28
+  port: 443
+  type: vless
+  uuid: e9756df6-c789-416d-b264-6d94035b9e17
+  tls: true
+  servername: e9756df6.ferrin.uk
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: auto
+  udp: true
+- type: ss
+  name: ❓未知丨yoyapai.com
+  server: 202.50.253.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹IT意大利丨yoyapai.com (7)
   server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 | ITA 3
+  server: 202.50.253.45
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 | ITA 7
-  server: 202.50.253.72
+  server: 202.50.253.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -433,45 +435,39 @@ proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - 🇭🇰 香港 | HKG 2
+  - 🇭🇰 香港 | HKG 4
   - 🇭🇰 香港 | HKG 3
-  - 🇭🇰 香港 | HKG
+  - 🇯🇵 日本 | JPN 3
+  - 🇭🇰 香港 | HKG 5
   - 🇯🇵JP日本丨yoyapai.com (4)
-  - 🇯🇵 日本 | JPN
-  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸 美国 | USA 20
+  - 🇺🇸 美国 | USA 25
+  - 🇺🇸 美国 | USA 6
   - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 19
+  - 🇺🇸 美国 | USA 17
   - 🇺🇸 美国 | USA 2
   - 🇩🇪 德国 | DEU 2
   - 🇳🇬 尼日利亚 | NGA
-  - 🇮🇹 意大利 | ITA 10
-  - 🇮🇹 意大利 | ITA 8
   - 🇮🇹 意大利 | ITA 2
   - 🇮🇹 意大利 | ITA 4
-  - 🇳🇱 荷兰 | NLD 4
+  - 🇲🇩 摩尔多瓦 | MDA
+  - 🇳🇱 荷兰 | NLD
   - 🇰🇷 韩国 | KOR 3
-  - 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇳🇿NZ新西兰丨yoyapai.com
   - 🇮🇹 意大利 | ITA 6
-  - 🇷🇺 俄罗斯 | RUS
-  - 🇩🇪 德国 | DEU 3
-  - 🇨🇦 加拿大 | CAN
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇪🇸ES西班牙丨yoyapai.com
-  - 🇩🇪 德国 | DEU 6
   - 🇮🇹 意大利 | ITA
-  - 🇵🇭 菲律宾 | PHL
   - 🇮🇹 意大利 | ITA 5
-  - 🇮🇹 意大利 | ITA 9
   - 🇩🇪 德国 | DEU 4
-  - 🇲🇾 马来西亚 | MYS
-  - 🇳🇱 荷兰 | NLD 6
-  - 🇮🇩 印尼 | IDN
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇳🇬 尼日利亚 | NGA 2
-  - 🇩🇪 德国 | DEU
+  - 🇫🇷 法国 | FRA
+  - 🇱🇻 拉脱维亚 | LVA 2
+  - 🇱🇻 拉脱维亚 | LVA
   - 🇳🇱 荷兰 | NLD 3
+  - ❓未知丨yoyapai.com
+  - 🇮🇹IT意大利丨yoyapai.com (7)
   - 🇮🇹 意大利 | ITA 3
   - 🇮🇹 意大利 | ITA 7
   url: http://www.gstatic.com/generate_204
@@ -479,40 +475,43 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
-  - 🇭🇰 香港 | HKG 2
+  - 🇭🇰 香港 | HKG 4
   - 🇭🇰 香港 | HKG 3
-  - 🇭🇰 香港 | HKG
+  - 🇭🇰 香港 | HKG 5
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: JP-POOL
   type: url-test
   proxies:
+  - 🇯🇵 日本 | JPN 3
   - 🇯🇵JP日本丨yoyapai.com (4)
-  - 🇯🇵 日本 | JPN
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: US-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸 美国 | USA 20
+  - 🇺🇸 美国 | USA 25
+  - 🇺🇸 美国 | USA 6
   - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 19
+  - 🇺🇸 美国 | USA 17
   - 🇺🇸 美国 | USA 2
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA
-  - 🇯🇵JP日本丨yoyapai.com (4)
-  - 🇺🇸 美国 | USA 4
-  - 🇮🇹 意大利 | ITA 10
   - 🇮🇹 意大利 | ITA 4
-  - 🇮🇹 意大利 | ITA 8
   - 🇮🇹 意大利 | ITA 2
-  - 🇮🇹 意大利 | ITA 5
+  - 🇺🇸 美国 | USA 20
+  - 🇮🇹 意大利 | ITA 7
+  - 🇮🇹 意大利 | ITA 3
+  - 🇮🇹 意大利 | ITA
+  - ❓未知丨yoyapai.com
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
