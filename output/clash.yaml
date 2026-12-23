@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-23T15:03:08.863836+00:00'
+generated-at: '2026-12-23T20:50:51.493853+00:00'
 proxies:
 - name: 🇭🇰 香港 | HKG
   server: 152.175.12.244
@@ -50,20 +50,6 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇸 美国 | USA 6
-  server: workable-monster-18048-2053.box.upstash.dev
-  port: 443
-  type: vless
-  uuid: 538b9977-6669-42f9-b6c9-7457ecd017df
-  tls: true
-  servername: workable-monster-18048-2053.box.upstash.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: workable-monster-18048-2053.box.upstash.dev
-  udp: true
 - name: 🇺🇸 美国 | USA 3
   server: 31.58.191.140
   port: 8443
@@ -118,6 +104,14 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇫🇷 法国 | FRA 5
+  server: 152.175.12.244
+  port: 55619
+  type: trojan
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
 - name: 🇩🇪 德国 | DEU 2
   server: 170.62.194.103
   port: 443
@@ -131,14 +125,6 @@ proxies:
   servername: anytype.io
   client-fingerprint: firefox
   network: tcp
-- name: 🇫🇷 法国 | FRA 5
-  server: 152.175.12.244
-  port: 55619
-  type: trojan
-  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (11)
   server: 202.50.253.27
@@ -164,6 +150,14 @@ proxies:
   sni: www.biliimg.com
   skip-cert-verify: true
   udp: true
+- name: 🇳🇬 尼日利亚 | NGA
+  server: 152.175.12.244
+  port: 55619
+  type: trojan
+  password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (12)
   server: 202.50.253.54
@@ -173,14 +167,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 | NGA
-  server: 152.175.12.244
-  port: 55619
-  type: trojan
-  password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
 - type: ss
   name: 🇩🇪DE德国丨yoyapai.com (6)
   server: 202.50.253.72
@@ -343,15 +329,6 @@ proxies:
   sni: www.biliimg.com
   skip-cert-verify: true
   udp: true
-- type: ss
-  name: ❓未知丨yoyapai.com (25)
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - type: vless
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 196.196.148.85
@@ -379,6 +356,15 @@ proxies:
     path: /connect
     mode: packet-up
   udp: true
+- type: ss
+  name: ❓未知丨yoyapai.com (25)
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - name: 🇩🇪 德国 | DEU 6
   server: r8.pythonmakemigreat.wiki
   port: 8443
@@ -415,18 +401,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- type: vmess
-  name: 🇨🇦CA加拿大
-  server: 178.93.212.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇩🇪 德国 | DEU 11
   server: fi2.relayhub.icu
   port: 8443
@@ -444,6 +418,18 @@ proxies:
     host: fi2.relayhub.icu
     mode: packet-up
   udp: true
+- type: vmess
+  name: 🇨🇦CA加拿大
+  server: 178.93.212.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇵🇱 波兰 | POL 2
   server: pl2.relaysurf.icu
   port: 8443
@@ -492,14 +478,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇧🇷 巴西 | BRA
-  server: 152.175.12.244
-  port: 55619
-  type: trojan
-  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
 - name: 🇸🇪 瑞典 | SWE
   server: 152.175.12.244
   port: 55619
@@ -517,24 +495,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇩🇪 德国 | DEU 4
-  server: kx7.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (13)
   server: 202.50.253.36
@@ -602,6 +562,15 @@ proxies:
   servername: anytype.io
   client-fingerprint: firefox
   network: tcp
+- type: ss
+  name: ❓未知丨yoyapai.com (17)
+  server: 202.50.253.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - name: 🇲🇽 墨西哥 | MEX
   server: 178.93.231.7
   port: 52014
@@ -616,15 +585,6 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- type: ss
-  name: ❓未知丨yoyapai.com (17)
-  server: 202.50.253.18
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - name: 🇫🇷 法国 | FRA 2
   server: 195.154.44.227
   port: 55668
@@ -745,18 +705,17 @@ proxy-groups:
   - 🇯🇵JP日本丨yoyapai.com (4)
   - 🇺🇸US美国
   - 🇺🇸US美国 (4)
-  - 🇺🇸 美国 | USA 6
   - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA
   - 🇺🇸US美国 (2)
-  - 🇩🇪 德国 | DEU 2
   - 🇫🇷 法国 | FRA 5
+  - 🇩🇪 德国 | DEU 2
   - ❓未知丨yoyapai.com (11)
   - 🇮🇳 印度 | IND
   - 🇧🇪 比利时 | BEL
-  - ❓未知丨yoyapai.com (12)
   - 🇳🇬 尼日利亚 | NGA
+  - ❓未知丨yoyapai.com (12)
   - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇩🇪DE德国丨yoyapai.com
   - 🇩🇪 德国 | DEU 7
@@ -771,30 +730,28 @@ proxy-groups:
   - 🇹🇷 土耳其 | TUR
   - 🇩🇪 德国 | DEU 5
   - 🇦🇺 澳大利亚 | AUS
-  - ❓未知丨yoyapai.com (25)
   - 🇪🇸ES西班牙丨yoyapai.com
   - 🇵🇱 波兰 | POL
+  - ❓未知丨yoyapai.com (25)
   - 🇩🇪 德国 | DEU 6
   - 🇮🇹IT意大利
   - 🇮🇹 意大利 | ITA
-  - 🇨🇦CA加拿大
   - 🇩🇪 德国 | DEU 11
+  - 🇨🇦CA加拿大
   - 🇵🇱 波兰 | POL 2
   - 🇩🇪 德国 | DEU 13
   - 🇮🇹 意大利 | ITA 5
   - 🇩🇪 德国 | DEU 14
-  - 🇧🇷 巴西 | BRA
   - 🇸🇪 瑞典 | SWE
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - 🇩🇪 德国 | DEU 4
   - ❓未知丨yoyapai.com (13)
   - 🇦🇪 阿联酋 | ARE
   - 🇫🇷 法国 | FRA
   - 🇩🇪 德国 | DEU 9
   - 🇳🇱 荷兰 | NLD 2
   - 🇩🇪 德国 | DEU
-  - 🇲🇽 墨西哥 | MEX
   - ❓未知丨yoyapai.com (17)
+  - 🇲🇽 墨西哥 | MEX
   - 🇫🇷 法国 | FRA 2
   - 🇳🇴 挪威 | NOR
   - ❓未知丨yoyapai.com (24)
@@ -824,7 +781,6 @@ proxy-groups:
   proxies:
   - 🇺🇸US美国
   - 🇺🇸US美国 (4)
-  - 🇺🇸 美国 | USA 6
   - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA
@@ -834,17 +790,17 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇨🇦CA加拿大
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 6
+  - 🇺🇸US美国 (4)
+  - 🇺🇸 美国 | USA
   - 🇺🇸US美国 (2)
-  - 🇲🇽 墨西哥 | MEX
+  - 🇨🇦CA加拿大
   - 🇺🇸US美国
+  - 🇯🇵JP日本丨yoyapai.com (4)
+  - 🇺🇸 美国 | USA 5
+  - ❓未知丨yoyapai.com (12)
   - 🇮🇹 意大利 | ITA
   - ❓未知丨yoyapai.com (24)
-  - ❓未知丨yoyapai.com (11)
-  - ❓未知丨yoyapai.com (12)
-  - ❓未知丨yoyapai.com (17)
+  - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇮🇹IT意大利丨yoyapai.com (6)
   url: http://www.gstatic.com/generate_204
   interval: 120
