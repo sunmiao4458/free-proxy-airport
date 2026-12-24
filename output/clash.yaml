@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-24T15:24:04.829379+00:00'
+generated-at: '2026-12-24T20:46:54.628711+00:00'
 proxies:
 - name: 🇸🇬 新加坡 | SGP 5
   server: 172.64.150.17
@@ -92,6 +92,17 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇺🇸 美国 | USA 9
+  server: 188.208.48.8
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - name: 🇺🇸 美国 | USA 11
   server: www.garmin.com
   port: 443
@@ -118,17 +129,6 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇸 美国 | USA 9
-  server: 188.208.48.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - name: 🇺🇸 美国 | USA 8
   server: 104.18.94.107
   port: 443
@@ -161,6 +161,20 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
   udp: true
+- name: 🇺🇸 美国 | USA 3
+  server: 38.99.82.154
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
 - name: 🇺🇸 美国 | USA 6
   server: 104.17.139.125
   port: 443
@@ -189,20 +203,6 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: 🇺🇸 美国 | USA 3
-  server: 38.99.82.154
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
 - name: 🇺🇸 美国 | USA 4
   server: cu.877774.xyz
   port: 443
@@ -241,16 +241,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇺🇸 美国 | USA 14
-  server: 38.68.134.232
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇺🇸 美国 | USA 15
   server: 137.175.82.44
   port: 20022
@@ -263,6 +253,30 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
+- name: 🇺🇸 美国 | USA 14
+  server: 38.68.134.232
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 美国 | USA 2
+  server: 188.208.49.7
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
 - type: vmess
   name: 🇺🇸US美国 (2)
   server: 76.9.109.15
@@ -291,33 +305,6 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
   udp: true
-- name: 🇺🇸 美国 | USA 2
-  server: 188.208.49.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国 | DEU 2
-  server: 170.62.194.103
-  port: 443
-  type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  servername: anytype.io
-  client-fingerprint: firefox
-  network: tcp
 - type: ss
   name: ❓未知丨yoyapai.com (11)
   server: 202.50.253.27
@@ -362,21 +349,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- type: vless
-  name: 🇩🇪DE德国丨yoyapai.com
-  server: 170.62.194.102
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: anytype.io
-  sni: anytype.io
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
 - name: 🇱🇺 卢森堡 | LUX
   server: 172.67.67.89
   port: 443
@@ -460,20 +432,6 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
   udp: true
-- name: 🇪🇪 爱沙尼亚 | EST
-  server: 89.105.212.7
-  port: 443
-  type: vless
-  uuid: 04ba63b1-be37-4feb-b7b4-d1cba7b94e15
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA
-    short-id: d27809ab7c93561d
-  servername: metrics.wetkiss.ru
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
 - name: 🇦🇹 奥地利 | AUT
   server: 82.110.60.6
   port: 11371
@@ -498,6 +456,15 @@ proxies:
     path: /
     mode: auto
   udp: true
+- type: ss
+  name: ❓未知丨yoyapai.com (25)
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - type: vless
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 196.196.148.85
@@ -526,15 +493,6 @@ proxies:
     host: pl1.efv.me
     mode: stream-one
   udp: true
-- type: ss
-  name: ❓未知丨yoyapai.com (25)
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - name: 🇧🇷 巴西 | BRA 2
   server: 151.244.213.9
   port: 19999
@@ -666,13 +624,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇰🇷 韩国 | KOR
-  server: 43.203.181.82
-  port: 8443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  udp: true
 - name: 🇫🇷 法国 | FRA
   server: 163.172.117.163
   port: 36699
@@ -711,27 +662,6 @@ proxies:
   skip-cert-verify: true
   ports: 33000-39000
   udp: true
-- name: 🇳🇱 荷兰 | NLD 2
-  server: 144.31.173.194
-  port: 8443
-  type: vless
-  uuid: 04ba63b1-be37-4feb-b7b4-d1cba7b94e15
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
-    short-id: f28145401b4f633a
-  servername: ligastavok.ru
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国 | DEU 9
-  server: 18.193.83.52
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
 - name: 🇱🇺 卢森堡 | LUX 2
   server: 104.25.245.106
   port: 443
@@ -748,13 +678,6 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
   udp: true
-- name: 🇩🇪 德国 | DEU
-  server: 13.140.198.99
-  port: 7341
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: xncV7u7I9d4RH22tGv_cisjitXez8003
-  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (17)
   server: 202.50.253.18
@@ -764,22 +687,12 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 | LVA
-  server: 144.31.174.188
-  port: 17443
-  type: vless
-  uuid: cbc642b4-1b87-4eab-aa3b-79ac296483ff
-  tls: true
-  reality-opts:
-    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
-    short-id: f28145401b4f633a
-  servername: www.samsung.com
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: www.samsung.com
-    mode: auto
+- name: 🇩🇪 德国 | DEU
+  server: 13.140.198.99
+  port: 7341
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: xncV7u7I9d4RH22tGv_cisjitXez8003
   udp: true
 - name: 🇧🇷 巴西 | BRA 6
   server: 151.244.213.27
@@ -882,28 +795,26 @@ proxy-groups:
   - 🇯🇵JP日本丨yoyapai.com (4)
   - 🇸🇬 新加坡 | SGP 4
   - 🇺🇸US美国
+  - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 11
   - 🇺🇸US美国 (4)
-  - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 8
   - 🇺🇸 美国 | USA 16
+  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 6
   - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 10
-  - 🇺🇸 美国 | USA 14
   - 🇺🇸 美国 | USA 15
+  - 🇺🇸 美国 | USA 14
+  - 🇺🇸 美国 | USA 2
   - 🇺🇸US美国 (2)
   - 🇺🇸 美国 | USA 12
-  - 🇺🇸 美国 | USA 2
-  - 🇩🇪 德国 | DEU 2
   - ❓未知丨yoyapai.com (11)
   - ❓未知丨yoyapai.com (12)
   - 🇪🇪 爱沙尼亚 | EST 2
   - 🇩🇪DE德国丨yoyapai.com (6)
-  - 🇩🇪DE德国丨yoyapai.com
   - 🇱🇺 卢森堡 | LUX
   - 🇧🇷 巴西 | BRA 5
   - 🇮🇹IT意大利丨yoyapai.com (3)
@@ -911,12 +822,11 @@ proxy-groups:
   - 🇨🇦 加拿大 | CAN
   - 🇮🇹IT意大利丨yoyapai.com (6)
   - 🇩🇪 德国 | DEU 3
-  - 🇪🇪 爱沙尼亚 | EST
   - 🇦🇹 奥地利 | AUT
   - 🇦🇹 奥地利 | AUT 2
+  - ❓未知丨yoyapai.com (25)
   - 🇪🇸ES西班牙丨yoyapai.com
   - 🇵🇱 波兰 | POL
-  - ❓未知丨yoyapai.com (25)
   - 🇧🇷 巴西 | BRA 2
   - 🇮🇹IT意大利
   - 🇨🇦CA加拿大
@@ -929,16 +839,12 @@ proxy-groups:
   - 🇮🇹IT意大利丨yoyapai.com (2)
   - 🇧🇷 巴西 | BRA 4
   - ❓未知丨yoyapai.com (13)
-  - 🇰🇷 韩国 | KOR
   - 🇫🇷 法国 | FRA
   - 🇮🇩 印尼 | IDN
   - 🇹🇭 泰国 | THA
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇩🇪 德国 | DEU 9
   - 🇱🇺 卢森堡 | LUX 2
-  - 🇩🇪 德国 | DEU
   - ❓未知丨yoyapai.com (17)
-  - 🇱🇻 拉脱维亚 | LVA
+  - 🇩🇪 德国 | DEU
   - 🇧🇷 巴西 | BRA 6
   - 🇫🇷 法国 | FRA 2
   - 🇳🇱 荷兰 | NLD 3
@@ -970,41 +876,40 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇺🇸US美国
+  - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 11
   - 🇺🇸US美国 (4)
-  - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 8
   - 🇺🇸 美国 | USA 16
+  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 6
   - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 10
-  - 🇺🇸 美国 | USA 14
   - 🇺🇸 美国 | USA 15
+  - 🇺🇸 美国 | USA 14
+  - 🇺🇸 美国 | USA 2
   - 🇺🇸US美国 (2)
   - 🇺🇸 美国 | USA 12
-  - 🇺🇸 美国 | USA 2
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA 14
-  - 🇨🇦 加拿大 | CAN
-  - 🇺🇸 美国 | USA 10
-  - 🇨🇦CA加拿大
   - 🇺🇸 美国 | USA 9
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸US美国 (2)
+  - 🇨🇦 加拿大 | CAN
   - 🇺🇸 美国 | USA 2
+  - 🇺🇸 美国 | USA 3
+  - 🇨🇦CA加拿大
+  - 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 14
   - 🇺🇸US美国
-  - 🇺🇸US美国 (4)
-  - 🇱🇺 卢森堡 | LUX
   - 🇩🇪 德国 | DEU 10
-  - ❓未知丨yoyapai.com (25)
-  - ❓未知丨yoyapai.com (12)
+  - 🇺🇸US美国 (2)
+  - 🇮🇹IT意大利丨yoyapai.com (6)
+  - ❓未知丨yoyapai.com (17)
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
