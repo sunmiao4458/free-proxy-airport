@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-31T15:36:23.738022+00:00'
+generated-at: '2026-12-31T21:43:00.935161+00:00'
 proxies:
 - name: 🇭🇰 香港 | HKG 2
   server: 8.217.1.203
@@ -66,18 +66,6 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- type: vmess
-  name: 🇺🇸US美国 (4)
-  server: 158.173.4.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇺🇸 美国 | USA 11
   server: 137.175.82.44
   port: 20022
@@ -91,6 +79,18 @@ proxies:
   alpn:
   - h3
   udp: true
+- type: vmess
+  name: 🇺🇸US美国 (4)
+  server: 158.173.4.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇺🇸 美国 | USA 9
   server: 38.6.222.131
   port: 11008
@@ -258,20 +258,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇩🇪 德国 | DEU 2
-  server: starling.antiviruses.cc
-  port: 443
-  type: vless
-  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM
-    short-id: 5483a67ef2a63f1a
-  servername: starling.antiviruses.cc
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
 - name: 🇧🇪 比利时 | BEL
   server: 164.37.224.249
   port: 443
@@ -435,6 +421,18 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
+- type: vmess
+  name: 🇮🇹IT意大利
+  server: 202.50.253.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
 - type: vless
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 196.196.148.85
@@ -449,18 +447,6 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-- type: vmess
-  name: 🇮🇹IT意大利
-  server: 202.50.253.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
 - type: vmess
   name: 🇨🇦CA加拿大
   server: 178.93.212.8
@@ -540,20 +526,6 @@ proxies:
     path: /connect
     mode: packet-up
   udp: true
-- name: 🇸🇪 瑞典 | SWE
-  server: 82.41.162.192
-  port: 443
-  type: vless
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
-    short-id: 72970fffa25bc747
-  servername: ad3b88t.se5.h1clayd.shop
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
 - name: 🇩🇪 德国 | DEU 14
   server: grs2.camellora1.ir
   port: 80
@@ -569,6 +541,20 @@ proxies:
     headers:
       Host:
       - tgju.org
+  udp: true
+- name: 🇸🇪 瑞典 | SWE
+  server: 82.41.162.192
+  port: 443
+  type: vless
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: firefox
+  network: tcp
   udp: true
 - type: ss
   name: 🇮🇹IT意大利丨yoyapai.com (2)
@@ -647,13 +633,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇩🇪 德国 | DEU
-  server: 47.87.184.48
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
 - name: 🇫🇷 法国 | FRA 2
   server: drdrqex.omegagr.online
   port: 8443
@@ -744,8 +723,8 @@ proxy-groups:
   - 🇭🇰 香港 | HKG
   - 🇯🇵JP日本丨yoyapai.com (4)
   - 🇺🇸US美国
-  - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 11
+  - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 6
   - 🇺🇸 美国 | USA 3
@@ -759,7 +738,6 @@ proxy-groups:
   - 🇺🇸 美国 | USA 2
   - 🇳🇱 荷兰 | NLD 7
   - ❓未知丨yoyapai.com (11)
-  - 🇩🇪 德国 | DEU 2
   - 🇧🇪 比利时 | BEL
   - 🇳🇱 荷兰 | NLD 8
   - ❓未知丨yoyapai.com (12)
@@ -773,16 +751,16 @@ proxy-groups:
   - 🇩🇪 德国 | DEU 19
   - ❓未知丨yoyapai.com (25)
   - 🇵🇱 波兰 | POL
-  - 🇪🇸ES西班牙丨yoyapai.com
   - 🇮🇹IT意大利
+  - 🇪🇸ES西班牙丨yoyapai.com
   - 🇨🇦CA加拿大
   - 🇮🇹 意大利 | ITA
   - 🇨🇭 瑞士 | CHE
   - 🇵🇱 波兰 | POL 2
   - 🇫🇷 法国 | FRA 3
   - 🇩🇪 德国 | DEU 13
-  - 🇸🇪 瑞典 | SWE
   - 🇩🇪 德国 | DEU 14
+  - 🇸🇪 瑞典 | SWE
   - 🇮🇹IT意大利丨yoyapai.com (2)
   - 🇬🇧 英国 | GBR 2
   - ❓未知丨yoyapai.com (13)
@@ -790,7 +768,6 @@ proxy-groups:
   - 🇫🇷 法国 | FRA
   - 🇳🇱 荷兰 | NLD 2
   - ❓未知丨yoyapai.com (17)
-  - 🇩🇪 德国 | DEU
   - 🇫🇷 法国 | FRA 2
   - 🇳🇱 荷兰 | NLD 3
   - ❓未知丨yoyapai.com (24)
@@ -817,8 +794,8 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇺🇸US美国
-  - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 11
+  - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 6
   - 🇺🇸 美国 | USA 3
@@ -836,16 +813,16 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇨🇦CA加拿大
-  - 🇺🇸US美国 (2)
   - 🇺🇸US美国
   - 🇺🇸US美国 (4)
-  - ❓未知丨yoyapai.com (17)
-  - ❓未知丨yoyapai.com (12)
+  - 🇺🇸US美国 (2)
   - 🇩🇪DE德国丨yoyapai.com (6)
-  - ❓未知丨yoyapai.com (11)
-  - 🇮🇹IT意大利丨yoyapai.com (6)
-  - ❓未知丨yoyapai.com (25)
   - ❓未知丨yoyapai.com (24)
+  - 🇮🇹IT意大利丨yoyapai.com (2)
+  - ❓未知丨yoyapai.com (17)
+  - 🇮🇹IT意大利丨yoyapai.com (3)
+  - ❓未知丨yoyapai.com (12)
+  - ❓未知丨yoyapai.com (11)
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
